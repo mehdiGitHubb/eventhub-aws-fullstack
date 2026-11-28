@@ -165,3 +165,12 @@ The frontend and backend have been integrated and deployed on AWS.
 GitHub: https://github.com/mehdiGitHubb
 
 Project: https://github.com/mehdiGitHubb/eventhub-aws-fullstack
+## Screenshots
+
+![Homepage](screenshots/homepage.png)
+
+![Homepage](screenshots/homepage2.png)
+
+![Event Details](screenshots/event_details.png)
+
+![Statistics](screenshots/stat.png)
